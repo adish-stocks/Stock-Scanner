@@ -123,21 +123,21 @@ date,type,symbol,name,setup,entry,buy_upto,target,sl,hold_days,status,exit_date,
 2026-11-27,intraday,GICRE,General Insurance Corporation of India,Intraday,337.09,,339.65,333.67,1,Target hit,2026-11-30,0.76
 2026-11-27,intraday,STARHEALTH,Star Health and Allied Insurance Company Ltd.,Intraday,575.32,,580.57,568.33,1,Target hit,2026-11-30,0.91
 2026-11-27,intraday,MCX,Multi Commodity Exchange of India Ltd.,Intraday,3943.74,,3985.64,3887.87,1,Target hit,2026-11-30,0.52
-2026-11-30,swing,PETRONET,Petronet LNG Ltd.,Momentum,335.0,336.84,342.38,323.94,3,Open,,
-2026-11-30,swing,ABCAPITAL,Aditya Birla Capital Ltd.,Momentum,427.15,430.13,439.08,409.25,3,Open,,
+2026-11-30,swing,PETRONET,Petronet LNG Ltd.,Momentum,335.0,336.84,342.38,323.94,3,Time exit,2026-12-03,0.3
+2026-11-30,swing,ABCAPITAL,Aditya Birla Capital Ltd.,Momentum,427.15,430.13,439.08,409.25,3,Time exit,2026-12-03,-3.13
 2026-11-30,swing,BOSCHLTD,Bosch Ltd.,Breakout,53100.0,53427.66,55065.96,51789.36,3,Skipped (gap up),2026-12-01,
-2026-11-30,swing,SUNTV,Sun TV Network Ltd.,Pullback,642.95,651.01,683.24,610.71,3,Open,,
-2026-11-30,swing,JSWSTEEL,JSW Steel Ltd.,Pullback,1332.4,1339.76,1369.2,1302.96,3,Open,,
+2026-11-30,swing,SUNTV,Sun TV Network Ltd.,Pullback,642.95,651.01,683.24,610.71,3,Time exit,2026-12-03,0.71
+2026-11-30,swing,JSWSTEEL,JSW Steel Ltd.,Pullback,1332.4,1339.76,1369.2,1302.96,3,Stop loss,2026-12-03,-2.4
 2026-11-30,swing,HAL,Hindustan Aeronautics Ltd.,Breakout,5274.2,5308.01,5477.09,5138.94,3,Target hit,2026-12-02,3.93
-2026-11-30,swing,GRAPHITE,Graphite India Ltd.,Pullback,807.6,813.92,839.22,782.31,3,Open,,
-2026-11-30,swing,360ONE,360 ONE WAM Ltd.,Momentum,1250.0,1258.71,1284.84,1197.74,3,Open,,
-2026-11-30,swing,URBANCO,Urban Company Ltd.,Breakout,187.86,189.96,200.43,179.48,3,Open,,
+2026-11-30,swing,GRAPHITE,Graphite India Ltd.,Pullback,807.6,813.92,839.22,782.31,3,Time exit,2026-12-03,2.91
+2026-11-30,swing,360ONE,360 ONE WAM Ltd.,Momentum,1250.0,1258.71,1284.84,1197.74,3,Time exit,2026-12-03,-3.52
+2026-11-30,swing,URBANCO,Urban Company Ltd.,Breakout,187.86,189.96,200.43,179.48,3,Target hit,2026-12-03,6.83
 2026-11-30,swing,GLAND,Gland Pharma Ltd.,Breakout,3468.8,3493.15,3614.92,3371.39,3,Skipped (gap up),2026-12-01,
-2026-11-30,swing,BHEL,Bharat Heavy Electricals Ltd.,Pullback,434.5,437.92,451.58,420.84,3,Open,,
-2026-11-30,swing,IDFCFIRSTB,IDFC First Bank Ltd.,Momentum,88.97,89.54,91.26,85.54,3,Open,,
-2026-11-30,swing,INDIGO,InterGlobe Aviation Ltd.,Momentum,5644.1,5680.1,5788.12,5428.07,3,Open,,
+2026-11-30,swing,BHEL,Bharat Heavy Electricals Ltd.,Pullback,434.5,437.92,451.58,420.84,3,Target hit,2026-12-03,4.23
+2026-11-30,swing,IDFCFIRSTB,IDFC First Bank Ltd.,Momentum,88.97,89.54,91.26,85.54,3,Stop loss,2026-12-03,-3.34
+2026-11-30,swing,INDIGO,InterGlobe Aviation Ltd.,Momentum,5644.1,5680.1,5788.12,5428.07,3,Time exit,2026-12-03,-2.84
 2026-11-30,swing,MOTHERSON,Samvardhana Motherson International Ltd.,Pullback,172.93,174.4,180.27,167.06,3,Stop loss,2026-12-01,-2.59
-2026-11-30,swing,NYKAA,FSN E-Commerce Ventures Ltd.,Pullback,361.95,364.38,374.1,352.23,3,Open,,
+2026-11-30,swing,NYKAA,FSN E-Commerce Ventures Ltd.,Pullback,361.95,364.38,374.1,352.23,3,Time exit,2026-12-03,1.08
 2026-11-30,intraday,BAJFINANCE,Bajaj Finance Ltd.,Intraday,1098.55,,1107.85,1086.15,1,Stop loss,2026-12-01,-1.22
 2026-11-30,intraday,RELIANCE,Reliance Industries Ltd.,Intraday,1392.39,,1401.36,1380.44,1,Not triggered,2026-12-01,
 2026-11-30,intraday,IDFCFIRSTB,IDFC First Bank Ltd.,Intraday,89.06,,89.75,88.14,1,Not triggered,2026-12-01,
@@ -159,7 +159,7 @@ date,type,symbol,name,setup,entry,buy_upto,target,sl,hold_days,status,exit_date,
 2026-12-01,swing,KAJARIACER,Kajaria Ceramics Ltd.,Pullback,1224.3,1232.75,1266.54,1190.51,3,Open,,
 2026-12-01,swing,PAYTM,One 97 Communications Ltd.,Pullback,1816.0,1833.46,1903.31,1746.15,3,Stop loss,2026-12-02,-2.12
 2026-12-01,swing,MINDACORP,Minda Corporation Ltd.,Pullback,721.65,727.87,752.74,696.78,3,Open,,
-2026-12-01,swing,MPHASIS,MphasiS Ltd.,Pullback,2468.0,2488.63,2571.15,2385.48,3,Open,,
+2026-12-01,swing,MPHASIS,MphasiS Ltd.,Pullback,2468.0,2488.63,2571.15,2385.48,3,Stop loss,2026-12-03,-2.9
 2026-12-01,swing,ZENTEC,Zen Technologies Ltd.,Breakout,1909.3,1924.71,2001.76,1847.66,3,Target hit,2026-12-02,4.79
 2026-12-01,swing,SHYAMMETL,Shyam Metalics and Energy Ltd.,Breakout,1390.2,1402.07,1461.45,1342.7,3,Open,,
 2026-12-01,swing,PIDILITIND,Pidilite Industries Ltd.,Pullback,1600.1,1609.78,1648.49,1561.39,3,Open,,
@@ -177,7 +177,7 @@ date,type,symbol,name,setup,entry,buy_upto,target,sl,hold_days,status,exit_date,
 2026-12-02,swing,VIJAYA,Vijaya Diagnostic Centre Ltd.,Pullback,1564.7,1579.66,1654.45,1504.87,3,Open,,
 2026-12-02,swing,NUVAMA,Nuvama Wealth Management Ltd.,Pullback,1853.5,1872.01,1964.58,1779.45,3,Open,,
 2026-12-02,swing,ASTERDM,Aster DM Quality Care Ltd.,Pullback,740.45,746.73,778.12,715.34,3,Open,,
-2026-12-02,swing,NEULANDLAB,Neuland Laboratories Ltd.,Pullback,21520.0,21684.3,22505.83,20862.78,3,Open,,
+2026-12-02,swing,NEULANDLAB,Neuland Laboratories Ltd.,Pullback,21520.0,21684.3,22505.83,20862.78,3,Skipped (gap up),2026-12-03,
 2026-12-02,swing,MOTHERSON,Samvardhana Motherson International Ltd.,Pullback,167.5,168.93,176.1,161.77,3,Open,,
 2026-12-02,swing,SUNTV,Sun TV Network Ltd.,Pullback,655.0,662.48,699.87,625.08,3,Open,,
 2026-12-02,swing,MINDACORP,Minda Corporation Ltd.,Pullback,730.1,736.39,767.82,704.96,3,Open,,
@@ -186,15 +186,40 @@ date,type,symbol,name,setup,entry,buy_upto,target,sl,hold_days,status,exit_date,
 2026-12-02,swing,NYKAA,FSN E-Commerce Ventures Ltd.,Pullback,360.4,362.73,374.36,351.09,3,Open,,
 2026-12-02,swing,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Pullback,1904.0,1915.83,1974.96,1856.69,3,Open,,
 2026-12-02,swing,ZYDUSLIFE,Zydus Lifesciences Ltd.,Pullback,1199.0,1206.53,1244.19,1168.88,3,Open,,
-2026-12-02,swing,CUB,City Union Bank Ltd.,Pullback,236.7,239.08,251.0,227.17,3,Open,,
+2026-12-02,swing,CUB,City Union Bank Ltd.,Pullback,236.7,239.08,251.0,227.17,3,Stop loss,2026-12-03,-4.03
 2026-12-02,swing,AEGISLOG,Aegis Logistics Ltd.,Breakout,1344.8,1361.29,1443.73,1278.85,3,Open,,
-2026-12-02,intraday,IGL,Indraprastha Gas Ltd.,Intraday,153.25,,154.49,151.61,1,Open,,
-2026-12-02,intraday,SUNTV,Sun TV Network Ltd.,Intraday,658.46,,667.43,646.49,1,Open,,
-2026-12-02,intraday,WELSPUNLIV,Welspun Living Ltd.,Intraday,292.89,,296.76,287.74,1,Open,,
-2026-12-02,intraday,BAJFINANCE,Bajaj Finance Ltd.,Intraday,1088.69,,1097.37,1077.12,1,Open,,
-2026-12-02,intraday,PIDILITIND,Pidilite Industries Ltd.,Intraday,1599.6,,1610.9,1584.53,1,Open,,
-2026-12-02,intraday,ETERNAL,Eternal Ltd.,Intraday,374.72,,377.85,370.56,1,Open,,
-2026-12-02,intraday,NH,Narayana Hrudayalaya Ltd.,Intraday,1994.09,,2009.53,1973.51,1,Open,,
-2026-12-02,intraday,BEL,Bharat Electronics Ltd.,Intraday,420.17,,422.77,416.71,1,Open,,
-2026-12-02,intraday,ICICIBANK,ICICI Bank Ltd.,Intraday,1651.65,,1663.22,1636.23,1,Open,,
-2026-12-02,intraday,LAURUSLABS,Laurus Labs Ltd.,Intraday,2576.17,,2601.56,2542.32,1,Open,,
+2026-12-02,intraday,IGL,Indraprastha Gas Ltd.,Intraday,153.25,,154.49,151.61,1,Not triggered,2026-12-03,
+2026-12-02,intraday,SUNTV,Sun TV Network Ltd.,Intraday,658.46,,667.43,646.49,1,Not triggered,2026-12-03,
+2026-12-02,intraday,WELSPUNLIV,Welspun Living Ltd.,Intraday,292.89,,296.76,287.74,1,Stop loss,2026-12-03,-1.76
+2026-12-02,intraday,BAJFINANCE,Bajaj Finance Ltd.,Intraday,1088.69,,1097.37,1077.12,1,Target hit,2026-12-03,0.8
+2026-12-02,intraday,PIDILITIND,Pidilite Industries Ltd.,Intraday,1599.6,,1610.9,1584.53,1,Not triggered,2026-12-03,
+2026-12-02,intraday,ETERNAL,Eternal Ltd.,Intraday,374.72,,377.85,370.56,1,Stop loss,2026-12-03,-1.11
+2026-12-02,intraday,NH,Narayana Hrudayalaya Ltd.,Intraday,1994.09,,2009.53,1973.51,1,Target hit,2026-12-03,0.77
+2026-12-02,intraday,BEL,Bharat Electronics Ltd.,Intraday,420.17,,422.77,416.71,1,Target hit,2026-12-03,0.31
+2026-12-02,intraday,ICICIBANK,ICICI Bank Ltd.,Intraday,1651.65,,1663.22,1636.23,1,Stop loss,2026-12-03,-1.85
+2026-12-02,intraday,LAURUSLABS,Laurus Labs Ltd.,Intraday,2576.17,,2601.56,2542.32,1,Not triggered,2026-12-03,
+2026-12-03,swing,GRAPHITE,Graphite India Ltd.,Momentum,834.4,840.54,858.98,797.54,3,Open,,
+2026-12-03,swing,AUROPHARMA,Aurobindo Pharma Ltd.,Momentum,1878.4,1889.38,1922.31,1812.53,3,Open,,
+2026-12-03,swing,NETWEB,Netweb Technologies India Ltd.,Breakout,4478.4,4521.18,4735.09,4307.28,3,Open,,
+2026-12-03,swing,URBANCO,Urban Company Ltd.,Breakout,195.89,198.14,209.39,186.89,3,Open,,
+2026-12-03,swing,LGEINDIA,LG Electronics India Ltd.,Pullback,1755.2,1767.45,1828.69,1706.21,3,Open,,
+2026-12-03,swing,ASTERDM,Aster DM Quality Care Ltd.,Pullback,772.95,779.43,811.83,747.03,3,Open,,
+2026-12-03,swing,TATACOMM,Tata Communications Ltd.,Pullback,1745.2,1758.19,1823.14,1693.24,3,Open,,
+2026-12-03,swing,LT,Larsen & Toubro Ltd.,Pullback,4130.0,4148.56,4241.33,4055.78,3,Open,,
+2026-12-03,swing,JSWINFRA,JSW Infrastructure Ltd.,Pullback,352.1,354.79,368.23,341.35,3,Open,,
+2026-12-03,swing,ZYDUSLIFE,Zydus Lifesciences Ltd.,Pullback,1205.8,1213.16,1249.98,1176.35,3,Open,,
+2026-12-03,swing,HDFCAMC,HDFC Asset Management Company Ltd.,Pullback,2616.7,2635.6,2730.08,2541.11,3,Open,,
+2026-12-03,swing,FSL,Firstsource Solutions Ltd.,Pullback,287.65,290.36,303.9,276.81,3,Open,,
+2026-12-03,swing,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Pullback,1921.9,1933.24,1989.92,1876.56,3,Open,,
+2026-12-03,swing,NYKAA,FSN E-Commerce Ventures Ltd.,Pullback,365.0,367.38,379.3,355.47,3,Open,,
+2026-12-03,swing,PIDILITIND,Pidilite Industries Ltd.,Pullback,1589.2,1598.41,1644.46,1552.36,3,Open,,
+2026-12-03,intraday,POWERINDIA,Hitachi Energy India Ltd.,Intraday,32877.84,,33233.15,32404.1,1,Open,,
+2026-12-03,intraday,NEULANDLAB,Neuland Laboratories Ltd.,Intraday,21791.77,,21981.92,21538.23,1,Open,,
+2026-12-03,intraday,WOCKPHARMA,Wockhardt Ltd.,Intraday,2402.4,,2429.86,2365.79,1,Open,,
+2026-12-03,intraday,HDFCAMC,HDFC Asset Management Company Ltd.,Intraday,2626.22,,2648.9,2595.99,1,Open,,
+2026-12-03,intraday,GVT&D,GE Vernova T&D India Ltd.,Intraday,4446.44,,4494.13,4382.86,1,Open,,
+2026-12-03,intraday,BSE,BSE Ltd.,Intraday,4090.79,,4127.56,4041.76,1,Open,,
+2026-12-03,intraday,DATAPATTNS,Data Patterns (India) Ltd.,Intraday,4460.06,,4509.09,4394.67,1,Open,,
+2026-12-03,intraday,GMRAIRPORT,GMR Airports Ltd.,Intraday,100.88,,101.76,99.7,1,Open,,
+2026-12-03,intraday,CDSL,Central Depository Services (India) Ltd.,Intraday,1440.44,,1452.62,1424.2,1,Open,,
+2026-12-03,intraday,GICRE,General Insurance Corporation of India,Intraday,341.24,,343.76,337.88,1,Open,,

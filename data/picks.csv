@@ -148,21 +148,21 @@ date,type,symbol,name,setup,entry,buy_upto,target,sl,hold_days,status,exit_date,
 2026-11-30,intraday,AMBUJACEM,Ambuja Cements Ltd.,Intraday,394.04,,397.22,389.81,1,Not triggered,2026-12-01,
 2026-11-30,intraday,AETHER,Aether Industries Ltd.,Intraday,1806.8,,1828.25,1778.21,1,Target hit,2026-12-01,1.19
 2026-11-30,intraday,UNOMINDA,UNO Minda Ltd.,Intraday,1393.59,,1406.08,1376.95,1,Not triggered,2026-12-01,
-2026-12-01,swing,KALYANKJIL,Kalyan Jewellers India Ltd.,Momentum,703.95,711.53,734.27,658.48,3,Open,,
-2026-12-01,swing,NUVAMA,Nuvama Wealth Management Ltd.,Pullback,1841.0,1860.17,1936.83,1764.34,3,Open,,
+2026-12-01,swing,KALYANKJIL,Kalyan Jewellers India Ltd.,Momentum,703.95,711.53,734.27,658.48,3,Time exit,2026-12-04,-3.7
+2026-12-01,swing,NUVAMA,Nuvama Wealth Management Ltd.,Pullback,1841.0,1860.17,1936.83,1764.34,3,Time exit,2026-12-04,-0.95
 2026-12-01,swing,BBOX,Black Box Ltd.,Momentum,935.25,945.75,977.27,872.23,3,Skipped (gap up),2026-12-02,
-2026-12-01,swing,BOSCHLTD,Bosch Ltd.,Breakout,53800.0,54130.68,55784.1,52477.26,3,Open,,
-2026-12-01,swing,SUNTV,Sun TV Network Ltd.,Pullback,651.05,658.86,690.09,619.82,3,Open,,
-2026-12-01,swing,NEULANDLAB,Neuland Laboratories Ltd.,Pullback,21270.0,21434.15,22090.77,20613.38,3,Open,,
-2026-12-01,swing,HAL,Hindustan Aeronautics Ltd.,Breakout,5410.0,5444.7,5618.22,5271.19,3,Open,,
-2026-12-01,swing,TATACAP,Tata Capital Ltd.,Pullback,341.9,344.16,353.18,332.87,3,Open,,
-2026-12-01,swing,KAJARIACER,Kajaria Ceramics Ltd.,Pullback,1224.3,1232.75,1266.54,1190.51,3,Open,,
+2026-12-01,swing,BOSCHLTD,Bosch Ltd.,Breakout,53800.0,54130.68,55784.1,52477.26,3,Time exit,2026-12-04,0.35
+2026-12-01,swing,SUNTV,Sun TV Network Ltd.,Pullback,651.05,658.86,690.09,619.82,3,Time exit,2026-12-04,-1.19
+2026-12-01,swing,NEULANDLAB,Neuland Laboratories Ltd.,Pullback,21270.0,21434.15,22090.77,20613.38,3,Target hit,2026-12-04,3.69
+2026-12-01,swing,HAL,Hindustan Aeronautics Ltd.,Breakout,5410.0,5444.7,5618.22,5271.19,3,Time exit,2026-12-04,0.55
+2026-12-01,swing,TATACAP,Tata Capital Ltd.,Pullback,341.9,344.16,353.18,332.87,3,Time exit,2026-12-04,-0.97
+2026-12-01,swing,KAJARIACER,Kajaria Ceramics Ltd.,Pullback,1224.3,1232.75,1266.54,1190.51,3,Time exit,2026-12-04,-1.4
 2026-12-01,swing,PAYTM,One 97 Communications Ltd.,Pullback,1816.0,1833.46,1903.31,1746.15,3,Stop loss,2026-12-02,-2.12
-2026-12-01,swing,MINDACORP,Minda Corporation Ltd.,Pullback,721.65,727.87,752.74,696.78,3,Open,,
+2026-12-01,swing,MINDACORP,Minda Corporation Ltd.,Pullback,721.65,727.87,752.74,696.78,3,Time exit,2026-12-04,-1.5
 2026-12-01,swing,MPHASIS,MphasiS Ltd.,Pullback,2468.0,2488.63,2571.15,2385.48,3,Stop loss,2026-12-03,-2.9
 2026-12-01,swing,ZENTEC,Zen Technologies Ltd.,Breakout,1909.3,1924.71,2001.76,1847.66,3,Target hit,2026-12-02,4.79
-2026-12-01,swing,SHYAMMETL,Shyam Metalics and Energy Ltd.,Breakout,1390.2,1402.07,1461.45,1342.7,3,Open,,
-2026-12-01,swing,PIDILITIND,Pidilite Industries Ltd.,Pullback,1600.1,1609.78,1648.49,1561.39,3,Open,,
+2026-12-01,swing,SHYAMMETL,Shyam Metalics and Energy Ltd.,Breakout,1390.2,1402.07,1461.45,1342.7,3,Stop loss,2026-12-04,-4.02
+2026-12-01,swing,PIDILITIND,Pidilite Industries Ltd.,Pullback,1600.1,1609.78,1648.49,1561.39,3,Stop loss,2026-12-04,-2.29
 2026-12-01,intraday,JKTYRE,JK Tyre & Industries Ltd.,Intraday,375.63,,378.93,371.21,1,Not triggered,2026-12-02,
 2026-12-01,intraday,CEATLTD,Ceat Ltd.,Intraday,3600.5,,3631.81,3558.75,1,Not triggered,2026-12-02,
 2026-12-01,intraday,SUNTV,Sun TV Network Ltd.,Intraday,659.66,,669.03,647.17,1,Not triggered,2026-12-02,
@@ -181,7 +181,7 @@ date,type,symbol,name,setup,entry,buy_upto,target,sl,hold_days,status,exit_date,
 2026-12-02,swing,MOTHERSON,Samvardhana Motherson International Ltd.,Pullback,167.5,168.93,176.1,161.77,3,Open,,
 2026-12-02,swing,SUNTV,Sun TV Network Ltd.,Pullback,655.0,662.48,699.87,625.08,3,Open,,
 2026-12-02,swing,MINDACORP,Minda Corporation Ltd.,Pullback,730.1,736.39,767.82,704.96,3,Open,,
-2026-12-02,swing,FLUOROCHEM,Gujarat Fluorochemicals Ltd.,Pullback,4872.2,4912.77,5115.59,4709.94,3,Open,,
+2026-12-02,swing,FLUOROCHEM,Gujarat Fluorochemicals Ltd.,Pullback,4872.2,4912.77,5115.59,4709.94,3,Target hit,2026-12-04,5.0
 2026-12-02,swing,RBLBANK,RBL Bank Ltd.,Pullback,395.1,397.82,411.4,384.23,3,Open,,
 2026-12-02,swing,NYKAA,FSN E-Commerce Ventures Ltd.,Pullback,360.4,362.73,374.36,351.09,3,Open,,
 2026-12-02,swing,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Pullback,1904.0,1915.83,1974.96,1856.69,3,Open,,
@@ -207,19 +207,44 @@ date,type,symbol,name,setup,entry,buy_upto,target,sl,hold_days,status,exit_date,
 2026-12-03,swing,TATACOMM,Tata Communications Ltd.,Pullback,1745.2,1758.19,1823.14,1693.24,3,Open,,
 2026-12-03,swing,LT,Larsen & Toubro Ltd.,Pullback,4130.0,4148.56,4241.33,4055.78,3,Open,,
 2026-12-03,swing,JSWINFRA,JSW Infrastructure Ltd.,Pullback,352.1,354.79,368.23,341.35,3,Open,,
-2026-12-03,swing,ZYDUSLIFE,Zydus Lifesciences Ltd.,Pullback,1205.8,1213.16,1249.98,1176.35,3,Open,,
+2026-12-03,swing,ZYDUSLIFE,Zydus Lifesciences Ltd.,Pullback,1205.8,1213.16,1249.98,1176.35,3,Stop loss,2026-12-04,-2.3
 2026-12-03,swing,HDFCAMC,HDFC Asset Management Company Ltd.,Pullback,2616.7,2635.6,2730.08,2541.11,3,Open,,
 2026-12-03,swing,FSL,Firstsource Solutions Ltd.,Pullback,287.65,290.36,303.9,276.81,3,Open,,
 2026-12-03,swing,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Pullback,1921.9,1933.24,1989.92,1876.56,3,Open,,
-2026-12-03,swing,NYKAA,FSN E-Commerce Ventures Ltd.,Pullback,365.0,367.38,379.3,355.47,3,Open,,
+2026-12-03,swing,NYKAA,FSN E-Commerce Ventures Ltd.,Pullback,365.0,367.38,379.3,355.47,3,Stop loss,2026-12-04,-2.61
 2026-12-03,swing,PIDILITIND,Pidilite Industries Ltd.,Pullback,1589.2,1598.41,1644.46,1552.36,3,Open,,
-2026-12-03,intraday,POWERINDIA,Hitachi Energy India Ltd.,Intraday,32877.84,,33233.15,32404.1,1,Open,,
-2026-12-03,intraday,NEULANDLAB,Neuland Laboratories Ltd.,Intraday,21791.77,,21981.92,21538.23,1,Open,,
-2026-12-03,intraday,WOCKPHARMA,Wockhardt Ltd.,Intraday,2402.4,,2429.86,2365.79,1,Open,,
-2026-12-03,intraday,HDFCAMC,HDFC Asset Management Company Ltd.,Intraday,2626.22,,2648.9,2595.99,1,Open,,
-2026-12-03,intraday,GVT&D,GE Vernova T&D India Ltd.,Intraday,4446.44,,4494.13,4382.86,1,Open,,
-2026-12-03,intraday,BSE,BSE Ltd.,Intraday,4090.79,,4127.56,4041.76,1,Open,,
-2026-12-03,intraday,DATAPATTNS,Data Patterns (India) Ltd.,Intraday,4460.06,,4509.09,4394.67,1,Open,,
-2026-12-03,intraday,GMRAIRPORT,GMR Airports Ltd.,Intraday,100.88,,101.76,99.7,1,Open,,
-2026-12-03,intraday,CDSL,Central Depository Services (India) Ltd.,Intraday,1440.44,,1452.62,1424.2,1,Open,,
-2026-12-03,intraday,GICRE,General Insurance Corporation of India,Intraday,341.24,,343.76,337.88,1,Open,,
+2026-12-03,intraday,POWERINDIA,Hitachi Energy India Ltd.,Intraday,32877.84,,33233.15,32404.1,1,Not triggered,2026-12-04,
+2026-12-03,intraday,NEULANDLAB,Neuland Laboratories Ltd.,Intraday,21791.77,,21981.92,21538.23,1,Stop loss,2026-12-04,-1.16
+2026-12-03,intraday,WOCKPHARMA,Wockhardt Ltd.,Intraday,2402.4,,2429.86,2365.79,1,Stop loss,2026-12-04,-1.52
+2026-12-03,intraday,HDFCAMC,HDFC Asset Management Company Ltd.,Intraday,2626.22,,2648.9,2595.99,1,Stop loss,2026-12-04,-1.15
+2026-12-03,intraday,GVT&D,GE Vernova T&D India Ltd.,Intraday,4446.44,,4494.13,4382.86,1,Not triggered,2026-12-04,
+2026-12-03,intraday,BSE,BSE Ltd.,Intraday,4090.79,,4127.56,4041.76,1,Stop loss,2026-12-04,-1.2
+2026-12-03,intraday,DATAPATTNS,Data Patterns (India) Ltd.,Intraday,4460.06,,4509.09,4394.67,1,Stop loss,2026-12-04,-1.47
+2026-12-03,intraday,GMRAIRPORT,GMR Airports Ltd.,Intraday,100.88,,101.76,99.7,1,Not triggered,2026-12-04,
+2026-12-03,intraday,CDSL,Central Depository Services (India) Ltd.,Intraday,1440.44,,1452.62,1424.2,1,Not triggered,2026-12-04,
+2026-12-03,intraday,GICRE,General Insurance Corporation of India,Intraday,341.24,,343.76,337.88,1,Not triggered,2026-12-04,
+2026-12-04,swing,BANKINDIA,Bank of India,Momentum,168.59,169.93,173.94,160.56,3,Open,,
+2026-12-04,swing,PETRONET,Petronet LNG Ltd.,Momentum,345.0,346.87,352.48,333.78,3,Open,,
+2026-12-04,swing,OBEROIRLTY,Oberoi Realty Ltd.,Momentum,1934.0,1948.21,1990.83,1848.75,3,Open,,
+2026-12-04,swing,BANKBARODA,Bank of Baroda,Momentum,289.0,290.88,296.53,277.71,3,Open,,
+2026-12-04,swing,COFORGE,Coforge Ltd.,Pullback,2122.0,2141.36,2238.14,2044.58,3,Open,,
+2026-12-04,swing,CDSL,Central Depository Services (India) Ltd.,Pullback,1434.0,1444.23,1495.38,1393.08,3,Open,,
+2026-12-04,swing,HCLTECH,HCL Technologies Ltd.,Pullback,1438.8,1449.52,1503.13,1395.91,3,Open,,
+2026-12-04,swing,LICHSGFIN,LIC Housing Finance Ltd.,Pullback,604.0,608.9,633.43,584.38,3,Open,,
+2026-12-04,swing,PNBHOUSING,PNB Housing Finance Ltd.,Pullback,1162.8,1172.05,1218.32,1125.78,3,Open,,
+2026-12-04,swing,TATACOMM,Tata Communications Ltd.,Pullback,1760.9,1773.69,1837.61,1709.76,3,Open,,
+2026-12-04,swing,RBLBANK,RBL Bank Ltd.,Breakout,408.9,411.91,426.93,396.88,3,Open,,
+2026-12-04,swing,FLUOROCHEM,Gujarat Fluorochemicals Ltd.,Breakout,5180.3,5221.91,5429.97,5013.85,3,Open,,
+2026-12-04,swing,PVRINOX,PVR INOX Ltd.,Pullback,1681.0,1696.03,1771.17,1620.89,3,Open,,
+2026-12-04,swing,AIIL,Authum Investment & Infrastructure Ltd.,Pullback,557.15,561.26,581.79,540.73,3,Open,,
+2026-12-04,swing,JSWINFRA,JSW Infrastructure Ltd.,Pullback,353.1,355.7,368.7,342.7,3,Open,,
+2026-12-04,intraday,JSWINFRA,JSW Infrastructure Ltd.,Intraday,354.85,,357.97,350.7,1,Open,,
+2026-12-04,intraday,TATACOMM,Tata Communications Ltd.,Intraday,1771.37,,1786.71,1750.91,1,Open,,
+2026-12-04,intraday,BLUESTARCO,Blue Star Ltd.,Intraday,1775.27,,1792.4,1752.43,1,Open,,
+2026-12-04,intraday,ACE,Action Construction Equipment Ltd.,Intraday,1331.13,,1344.04,1313.91,1,Open,,
+2026-12-04,intraday,MCX,Multi Commodity Exchange of India Ltd.,Intraday,4124.12,,4166.03,4068.24,1,Open,,
+2026-12-04,intraday,JYOTICNC,Jyoti CNC Automation Ltd.,Intraday,1128.03,,1140.76,1111.05,1,Open,,
+2026-12-04,intraday,LTM,LTM Ltd.,Intraday,4289.28,,4328.55,4236.94,1,Open,,
+2026-12-04,intraday,TCS,Tata Consultancy Services Ltd.,Intraday,2565.26,,2588.03,2534.91,1,Open,,
+2026-12-04,intraday,PHOENIXLTD,Phoenix Mills Ltd.,Intraday,2255.25,,2280.35,2221.79,1,Open,,
+2026-12-04,intraday,ASAHIINDIA,Asahi India Glass Ltd.,Intraday,1172.17,,1182.04,1159.01,1,Open,,
